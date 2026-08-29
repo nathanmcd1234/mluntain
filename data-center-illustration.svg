@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020a15"/><stop offset=".55" stop-color="#071c35"/><stop offset="1" stop-color="#020914"/></linearGradient>
+  <linearGradient id="rack" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0b2745"/><stop offset=".5" stop-color="#123b63"/><stop offset="1" stop-color="#06172a"/></linearGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0a2b48"/><stop offset="1" stop-color="#020812"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<path d="M0 0L800 190L1600 0V900H0Z" fill="#041321" opacity=".75"/>
+<path d="M0 900L800 410L1600 900Z" fill="url(#floor)"/>
+<!-- ceiling lights -->
+<g stroke="#2f9cff" stroke-width="7" opacity=".75" filter="url(#glow)">
+ <path d="M110 40L800 330"/><path d="M1490 40L800 330"/>
+ <path d="M350 0L800 330"/><path d="M1250 0L800 330"/>
+</g>
+<!-- left racks -->
+<g>
+ <rect x="55" y="270" width="300" height="470" rx="8" fill="url(#rack)" stroke="#24537d" stroke-width="4"/>
+ <rect x="385" y="315" width="245" height="400" rx="8" fill="url(#rack)" stroke="#24537d" stroke-width="4"/>
+ <rect x="660" y="355" width="130" height="350" rx="8" fill="#0b2a48" stroke="#24537d" stroke-width="4"/>
+</g>
+<!-- right racks -->
+<g>
+ <rect x="1245" y="270" width="300" height="470" rx="8" fill="url(#rack)" stroke="#24537d" stroke-width="4"/>
+ <rect x="970" y="315" width="245" height="400" rx="8" fill="url(#rack)" stroke="#24537d" stroke-width="4"/>
+ <rect x="810" y="355" width="130" height="350" rx="8" fill="#0b2a48" stroke="#24537d" stroke-width="4"/>
+</g>
+<!-- server slots and lights -->
+<g stroke="#3d7ba9" stroke-width="3">
+ <path d="M80 350H330M80 420H330M80 490H330M80 560H330M80 630H330"/>
+ <path d="M1270 350H1520M1270 420H1520M1270 490H1520M1270 560H1520M1270 630H1520"/>
+ <path d="M410 390H605M410 450H605M410 510H605M410 570H605M995 390H1190M995 450H1190M995 510H1190M995 570H1190"/>
+</g>
+<g fill="#38a9ff" filter="url(#glow)">
+ <circle cx="105" cy="338" r="5"/><circle cx="130" cy="338" r="5"/><circle cx="155" cy="338" r="5"/>
+ <circle cx="1295" cy="338" r="5"/><circle cx="1320" cy="338" r="5"/><circle cx="1345" cy="338" r="5"/>
+ <circle cx="435" cy="378" r="4"/><circle cx="460" cy="378" r="4"/><circle cx="1020" cy="378" r="4"/><circle cx="1045" cy="378" r="4"/>
+</g>
+<!-- central aisle -->
+<path d="M710 900L785 420H815L890 900Z" fill="#061827"/>
+<path d="M800 420V900" stroke="#1c75b5" stroke-width="3" opacity=".45"/>
+<text x="800" y="820" fill="#72bdf5" font-family="Arial, sans-serif" font-size="30" text-anchor="middle" letter-spacing="8">SECURE CLOUD INFRASTRUCTURE</text>
+</svg>
